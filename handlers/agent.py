@@ -1,12 +1,12 @@
-﻿import json, os, logging, httpx
+import json, os, logging, httpx
 from pathlib import Path
 from aiogram import Router, types
 from aiogram.filters import Command
 from datetime import datetime
 
 router = Router()
-log = logging.getLogger(name)
-BASE_DIR = Path(file).parent.parent
+log = logging.getLogger(__name__)
+BASE_DIR = Path(__file__).parent.parent
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 
 @router.message(Command("log"))
